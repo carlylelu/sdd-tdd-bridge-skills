@@ -1,5 +1,10 @@
 # 版本日志
 
+## [2.2.3] - 2026-12-02
+
+- 新增 CodeFree-O 建议提示输入内容：Tab 切换到「SDD-TDD 工作流」后，新会话输入框显示 preset_commands 预设建议，场景建议提供探索需求/提案变更/实施任务/双重验证四个阶段入口。
+- 宿主发送 LLM 请求前剥离 srdWorkerRecommendations 配置，不进入模型上下文；发布元数据同步补 presetCommands。
+
 ## [2.2.2] - 2026-11-27
 
 - CodeFree-O/OpenCode 的 Tab 模式名称改为“SDD-TDD 工作流”，迁移原 bridge_agent 配置并保留用户覆盖。

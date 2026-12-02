@@ -1,7 +1,7 @@
 {
   "name": "sdd-tdd-bridge",
-  "description": "OpenSpec-Superpowers bridge plugin — main Agent orchestrates 6 stage Skills (explore / proposal / load-context / planning / spec-compliance-check / dual-verify), deterministic checks for OpenSpec artifact format, Git Hooks for commit message, dual verification (OpenSpec verify + Superpowers verification) before archive. Connects OpenSpec (what to do) with Superpowers (how to do) with strong validation.",
-  "version": "2.2.2",
+  "description": "OpenSpec-Superpowers 衔接插件，提供统一主 Agent、6 阶段 Skill、OpenSpec 产物格式确定性检查、Git Hook 强制 commit message 规范、双重验证（OpenSpec verify + Superpowers verification）。连接 OpenSpec（管做什么）和 Superpowers（管怎么做），带强校验。",
+  "version": "2.2.3",
   "author": {
     "name": "carlylelu"
   },
@@ -16,5 +16,10 @@
     "spec-compliance",
     "dual-verify",
     "sdd"
-  ]
+  ],
+  "displayName": "sdd-tdd-bridge",
+  "isOfficial": false,
+  "changelog": "v2.2.3: 新增 CodeFree-O 建议提示输入内容（preset_commands 与场景建议），宿主发送 LLM 请求前剥离该配置，不进入模型上下文。",
+  "presetCommands": "查看当前变更的 Bridge 状态：说明所处阶段（探索/提案/加载上下文/规划/实现/双重验证）和下一步；无活跃变更时先给出 OpenSpec 接入指引",
+  "checks": "./checks/"
 }
